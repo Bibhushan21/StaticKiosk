@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosk Price Finder</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <main class="page">
+        <section class="panel">
+            <p class="eyebrow">Kiosk Price Finder</p>
+            <h1>Instant Product Price Search</h1>
+            <p class="subtext">Type a prefix like "A", "AP", or "BE". This static site reads prices directly from `products.csv`.</p>
+
+            <div class="search-wrap">
+                <label for="searchInput" class="visually-hidden">Search product</label>
+                <input
+                    id="searchInput"
+                    class="search-input"
+                    type="text"
+                    placeholder="Search product name (example: Becks)..."
+                    autocomplete="off"
+                    autofocus
+                >
+            </div>
+
+            <div class="meta-row">
+                <p id="resultCount">Loading products...</p>
+                <span class="search-hint">Live prefix search enabled</span>
+            </div>
+
+            <div class="list-header">
+                <span>Product</span>
+                <span>Total</span>
+            </div>
+            <ul id="productList" class="product-list"></ul>
+            <p id="emptyState" class="empty-state hidden">No products found for this prefix.</p>
+        </section>
+    </main>
+
+    <script src="./app.js"></script>
+</body>
+</html>
